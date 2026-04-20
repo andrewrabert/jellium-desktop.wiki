@@ -1,8 +1,9 @@
 When reporting bugs, you MUST use the `Bug report` template.
 
-<img width="895" height="352" alt="Screenshot_20260419_230458" src="https://github.com/user-attachments/assets/390378ac-859e-45fc-b08c-2b317c67b6be" />
+<img width="600" alt="Screenshot_20260419_230458" src="https://github.com/user-attachments/assets/390378ac-859e-45fc-b08c-2b317c67b6be" />
 
 ## Determining the version
+Only versions `3.0.0-dev` and onward are supported by us. Anything older is built from a [different codebase](https://github.com/jellyfin-archive/jellyfin-desktop-qt) that has been deprecated. The following instructions only apply to `3.0.0-dev` onwards.
 
 The version can be checked within the app by:
 1. right-clicking on empty space to open the browser context menu
