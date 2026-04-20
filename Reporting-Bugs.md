@@ -19,7 +19,7 @@ If this doesn't work for you, you can get the version via other means.
 ### Linux
 Run `jellyfin-desktop --version` in a terminal.
 
-<img width="400"  alt="cli" src="https://github.com/user-attachments/assets/3532eeaf-009d-4181-9c19-a002c80407dd" />
+<img width="400" alt="linux_1" src="https://github.com/user-attachments/assets/b8cfd71e-7105-4257-8257-e03be8c4001e" />
 
 
 #### Flatpak
