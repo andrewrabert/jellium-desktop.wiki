@@ -1,4 +1,6 @@
-When reporting bugs, you must report the exact version of the application you found the bug in.
+When reporting bugs, you MUST use the `Bug report` template.
+
+<img width="895" height="352" alt="Screenshot_20260419_230458" src="https://github.com/user-attachments/assets/390378ac-859e-45fc-b08c-2b317c67b6be" />
 
 ## Determining the version
 
