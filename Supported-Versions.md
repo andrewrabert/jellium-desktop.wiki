@@ -1,6 +1,8 @@
 > [!IMPORTANT]
 > **We are no longer accepting issues nor providing support for any of the old Qt-based releases of Jellyfin Desktop or Jellyfin Media Player.**
-> 
+>
+> The app is undergoing a complete rewrite due to an unfixable upstream bug in the Qt-based codebase (see [jellyfin-desktop-qt#1091](https://github.com/jellyfin-archive/jellyfin-desktop-qt/issues/1091)).
+>
 > | Version                                       | Supported          |
 > |-----------------------------------------------|--------------------|
 > | Jellyfin Media Player `1.12.1` or older       | :no_entry_sign:    |
