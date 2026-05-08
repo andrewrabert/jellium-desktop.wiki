@@ -3,11 +3,11 @@
 >
 > The app is undergoing a complete rewrite due to an unfixable upstream bug in the Qt-based codebase (see [jellyfin-desktop-qt#1091](https://github.com/jellyfin-archive/jellyfin-desktop-qt/issues/1091)).
 >
-> | Version                                       | Supported          |
-> |-----------------------------------------------|--------------------|
-> | Jellyfin Media Player `1.12.1` or older       | :no_entry_sign:    |
-> | Jellyfin Desktop `2.0.0` or older             | :no_entry_sign:    |
-> | Jellyfin Desktop `3.0.0-dev+050f640` or newer | :white_check_mark: |
+> | Version                                       | Supported              |
+> |-----------------------------------------------|------------------------|
+> | Jellyfin Media Player `1.12.1` or older       | :no_entry_sign: No     |
+> | Jellyfin Desktop `2.0.0` or older             | :no_entry_sign: No     |
+> | Jellyfin Desktop `3.0.0-dev+050f640` or newer | :white_check_mark: Yes |
 >
 > The latest `3.0.0-dev` builds can be found in our [project's README](https://github.com/jellyfin/jellyfin-desktop#downloads).
 
