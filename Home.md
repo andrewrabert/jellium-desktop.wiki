@@ -1,1 +1,1 @@
-Welcome to the jellyfin-desktop wiki!
+Welcome to the jellium-desktop wiki!
